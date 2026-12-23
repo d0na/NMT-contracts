@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the Technical Report below together with this repository at tag tr-nmt-v1.0."
+title: "NMT-contracts: Solidity reference implementation for Non-Fungible Mutable Tokens"
+authors:
+  - family-names: Donini
+    given-names: Francesco
+    affiliation: "Istituto di Informatica e Telematica (IIT), Consiglio Nazionale delle Ricerche (CNR)"
+version: tr-nmt-v1.0
+license: MIT
+repository-code: "https://github.com/d0na/NMT-contracts"
+preferred-citation:
+  type: report
+  title: "Non-Fungible Mutable Tokens: Framework Model, Architecture, and Implementation"
+  authors:
+    - family-names: Donini
+      given-names: Francesco
+  institution:
+    name: "Istituto di Informatica e Telematica (IIT), Consiglio Nazionale delle Ricerche (CNR)"
+  year: 2026

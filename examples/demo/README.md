@@ -12,7 +12,9 @@ Implementation* (Section 5).
 From the repository root, after `npm install --legacy-peer-deps`:
 
 ```sh
-node tr-nmt/verify.cjs . /path/to/soljson-v0.8.20+commit.a1b79de6.js
+curl -o soljson.js \
+  https://binaries.soliditylang.org/bin/soljson-v0.8.20+commit.a1b79de6.js
+node examples/demo/verify.cjs . soljson.js
 ```
 
 The script writes nothing to the repository.
